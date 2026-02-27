@@ -1,7 +1,5 @@
 # Installation Steps
 
----
-
 In order to install this web application you do the following:
 
 - Clone the [chef-claude repository](https://github.com/DralenFritz/chef-claude)

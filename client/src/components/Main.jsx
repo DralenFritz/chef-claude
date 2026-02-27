@@ -9,7 +9,13 @@ export default function Main() {
   const [ingredients, setIngredients] = React.useState([]);
 
   function addIngredient(formData) {
-    const newIngredient = formData.get("ingredient");
+    const input = formData.get("ingredient");
+    const newIngredient = input?.trim();
+
+    if (!newIngredient) {
+      alert("Please enter an ingredient");
+      return;
+    }
 
     setIngredients((prevIngredients) => [...prevIngredients, newIngredient]);
   }
